@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeextract"
+version = "0.1.0"
+description = "从手持扫描 LAS/LAZ 点云提取直管并逐根建模"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy==2.4.6",
+  "scipy==1.17.1",
+  "laspy==2.7.0",
+  "lazrs==0.9.0",
+  "PySide6==6.12.0",
+  "trimesh==5.2.2",
+  "psutil==7.2.2",
+  "pillow==13.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+pipeextract = "pipeextract.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]

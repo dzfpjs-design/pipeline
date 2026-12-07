@@ -1,0 +1,8 @@
+numpy==2.4.6
+scipy==1.17.1
+laspy==2.7.0
+lazrs==0.9.0
+PySide6==6.12.0
+trimesh==5.2.2
+psutil==7.2.2
+pillow==13.0.0
